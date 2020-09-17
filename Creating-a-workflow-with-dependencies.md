@@ -74,7 +74,7 @@ To display the current progress of the submitted pipeline, in a new shell run th
 ```
 aero-cli td diamond-1 
 ```
-![dashboard-1](https://github.com/deepbiome/aeropod-project/blob/dev/aero/diagrams/dashboard-1.png)
+
 
 the `td` option stands for TerminalDashboard, more on aero-cli in other sections of the docs. 
 We now launched the above workflow on the current `kubectl` context. The jobs will run in the context whether it is a GKE, AWS or a MiniKube context. Its very important to note that the `LocalPipelineExecutor` uses your local machine as the orchestrator of starting, stopping and monitoring of jobs. A suggestion would be running the the execution code on a screen. A fully cloud native execution and orchestration is currently underdevelopment which will use the same logic but allows for higher portability. 
